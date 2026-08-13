@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bukhari Lab — Digital Growth, AI Content and Social Media Solutions.">
+<title>Bukhari Lab | Digital Growth & AI Content</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#07080b;--panel:#101218;--text:#f5f7fa;--muted:#9ba3b2;--line:#252a34;--accent:#b7ff3c;--accent2:#72f5d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+.navbar{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid rgba(255,255,255,.06);position:sticky;top:0;background:rgba(7,8,11,.88);backdrop-filter:blur(16px);z-index:10}
+.logo{font-family:"Space Grotesk";font-size:20px;font-weight:700}.logo span{display:inline-grid;place-items:center;width:34px;height:34px;margin-right:8px;border-radius:10px;background:var(--accent);color:#07080b}.navbar nav{display:flex;gap:30px;color:#b9bec9;font-size:14px}.navbar nav a:hover{color:var(--accent)}.menu{display:none;background:none;border:0;color:#fff;font-size:25px}
+.hero{min-height:calc(100vh - 78px);padding:8% 7%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:7%}.badge,.section-head>span,.eyebrow,.cta span{font-size:11px;letter-spacing:2.5px;color:var(--accent);font-weight:800}
+.hero h1{font:700 clamp(55px,8vw,105px)/.95 "Space Grotesk";letter-spacing:-5px;margin:20px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:620px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;margin:30px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:12px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.25s}.btn.primary{background:var(--accent);color:#080a0b;border-color:var(--accent)}.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 35px rgba(183,255,60,.15)}.btn.ghost:hover{border-color:#596171}.stats{display:flex;gap:35px;margin-top:45px}.stats div{display:flex;flex-direction:column}.stats strong{font-family:"Space Grotesk";font-size:21px}.stats small{color:var(--muted);font-size:11px}
+.hero-card{height:510px;max-width:470px;width:100%;justify-self:end;border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 70% 15%,#20311d 0,#101218 35%,#0b0d11 70%);position:relative;overflow:hidden;display:grid;place-items:center}.orb{position:absolute;width:280px;height:280px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));filter:blur(3px);opacity:.9;box-shadow:0 0 100px rgba(183,255,60,.25)}.screen{position:relative;width:74%;height:60%;border:1px solid rgba(255,255,255,.2);background:rgba(8,10,12,.62);backdrop-filter:blur(14px);border-radius:22px;padding:35px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 25px 70px rgba(0,0,0,.45)}.screen span{font-size:11px;letter-spacing:4px;color:var(--accent)}.screen b{font:700 72px/.9 "Space Grotesk";letter-spacing:-5px}.screen small{color:#b9bec9;margin-top:14px}.card-label{position:absolute;top:28px;left:30px;font-size:11px;letter-spacing:2px;color:#9ba3b2}
+.section{padding:110px 7%;border-top:1px solid rgba(255,255,255,.06)}.section-head{max-width:760px;margin-bottom:45px}.section-head h2,.about h2,.cta h2{font:600 clamp(38px,5vw,62px)/1.02 "Space Grotesk";letter-spacing:-2.5px;margin:15px 0}.section-head em{color:var(--accent);font-style:normal}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{background:var(--panel);border:1px solid var(--line);padding:30px;border-radius:20px;min-height:250px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:#4a515e}.icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:#192019;color:var(--accent);font-size:21px;margin-bottom:40px}.service h3{font:600 21px "Space Grotesk";margin:0 0 9px}.service p{color:var(--muted);font-size:13px;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.about p{color:#aeb5c1;font-size:17px;max-width:600px}.cta{margin:30px 7% 110px;padding:65px;border:1px solid #30363f;border-radius:28px;background:linear-gradient(120deg,#12161a,#0c0f12);display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:45px;max-width:650px;margin-bottom:0}
+.contact-box{display:flex;justify-content:space-between;gap:30px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:35px}.contact-box h3{font:600 26px "Space Grotesk";margin:0 0 8px}.contact-box p{color:var(--muted);max-width:600px}.contact-links{display:flex;flex-direction:column;gap:14px;justify-content:center}.contact-links a{padding:11px 15px;border:1px solid var(--line);border-radius:10px;color:#dbe0e8}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}
+footer{padding:30px 7%;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:12px}footer div{display:flex;gap:15px}footer strong{color:#fff;font-family:"Space Grotesk"}
+@media(max-width:850px){.navbar{padding:0 5%}.navbar nav{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding:70px 5%}.hero-card{justify-self:start;height:390px;margin-top:20px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.cta{margin:20px 5% 70px;padding:40px;flex-direction:column;align-items:flex-start}.section{padding:80px 5%}.contact-box{flex-direction:column}}
+@media(max-width:520px){.hero h1{letter-spacing:-3px}.stats{gap:18px}.grid{grid-template-columns:1fr}.service{min-height:auto}.icon{margin-bottom:25px}.cta h2{font-size:35px}.screen b{font-size:52px}footer{padding:25px 5%;flex-direction:column;gap:10px}footer div{flex-direction:column;gap:2px}}
+
+.account-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.account{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:20px;transition:.25s}.account:hover{transform:translateY(-4px);border-color:#4a515e}.account-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:25px}.tag,.country{font-size:11px}.tag{color:var(--accent);border:1px solid rgba(183,255,60,.25);padding:5px 8px;border-radius:7px}.country{color:#c6ccd6}.account h3{font:600 21px "Space Grotesk";margin:0 0 8px}.account p{color:var(--muted);font-size:13px;min-height:42px}.account-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12px}.account-meta strong{color:#fff}.buy{display:block;text-align:center;margin-top:15px;padding:11px;border-radius:10px;background:var(--accent);color:#080a0b;font-size:13px;font-weight:800}.filter{border:1px solid var(--line);background:#101218;color:#cbd1db;padding:9px 14px;border-radius:9px;cursor:pointer;font-weight:700;font-size:12px}.filter:hover,.filter.active{background:var(--accent);border-color:var(--accent);color:#080a0b}
+@media(max-width:850px){.account-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.account-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="navbar">
+<a class="logo" href="#home"><span>B</span>Bukhari Lab</a>
+<button class="menu" aria-label="Open menu">☰</button>
+<nav><a href="#home">Home</a><a href="#accounts">Accounts</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+<div class="hero-copy">
+<div class="badge">DIGITAL • AI • SOCIAL MEDIA</div>
+<h1>Build. Grow.<br><span>Go Viral.</span></h1>
+<p>Bukhari Lab provides TikTok and YouTube account options, including USA, UK, new and available monetized accounts, plus digital content services.</p>
+<div class="actions"><a class="btn primary" href="#services">Explore Services</a><a class="btn ghost" href="#contact">Get Started →</a></div>
+<div class="stats"><div><strong>AI</strong><small>Content Creation</small></div><div><strong>Social</strong><small>Growth Strategy</small></div><div><strong>24/7</strong><small>Digital Ideas</small></div></div>
+</div>
+<div class="hero-card"><div class="orb"></div><div class="card-label">BUKHARI LAB</div><div class="screen"><span>CREATIVE</span><b>LAB</b><small>Ideas → Content → Growth</small></div></div>
+</section>
+
+<section id="services" class="section">
+<div class="section-head"><span>BUKHARI LAB MARKETPLACE</span><h2>Social media accounts ready for your <em>next project.</em></h2></div>
+<div class="grid">
+<article class="service"><div class="icon">🇺🇸</div><h3>USA Accounts</h3><p>TikTok and YouTube account options targeted to the USA market. Availability and account details are shown before purchase.</p></article>
+<article class="service"><div class="icon">🇬🇧</div><h3>UK Accounts</h3><p>TikTok and YouTube account options for UK-focused creators and projects, subject to availability.</p></article>
+<article class="service"><div class="icon">✦</div><h3>New Accounts</h3><p>Fresh TikTok and YouTube accounts for creators who want to start a new content project.</p></article>
+<article class="service"><div class="icon">⚡</div><h3>Monetized Accounts</h3><p>Available monetized account listings with clear details. Buyers should review platform eligibility and rules before purchase.</p></article>
+</div>
+<div style="margin-top:28px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#0d1014;color:#9ba3b2;font-size:13px">
+<strong style="color:#fff">Important:</strong> Account availability, monetization status and platform eligibility can change. Always verify the current TikTok or YouTube rules before buying or transferring an account.
+</div>
+</section>
+
+
+<section id="accounts" class="section">
+<div class="section-head"><span>ACCOUNT STORE</span><h2>Find your next <em>social account.</em></h2>
+<p style="color:var(--muted);max-width:680px">Browse sample listings below. Replace the sample details with your real inventory before publishing.</p></div>
+
+<div class="filters" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:25px">
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="tiktok">TikTok</button>
+<button class="filter" data-filter="youtube">YouTube</button>
+<button class="filter" data-filter="usa">USA</button>
+<button class="filter" data-filter="uk">UK</button>
+<button class="filter" data-filter="new">New</button>
+<button class="filter" data-filter="monetized">Monetized</button>
+</div>
+
+<div class="account-grid">
+<article class="account" data-tags="tiktok usa new">
+<div class="account-top"><span class="tag">TikTok</span><span class="country">🇺🇸 USA</span></div>
+<h3>USA TikTok — New</h3><p>Fresh account • Details on request</p>
+<div class="account-meta"><span>🆕 New</span><strong>Price: Contact</strong></div>
+<a class="buy" href="https://wa.me/923287210144?text=Assalamualaikum%20Bukhari%20Lab%2C%20mujhe%20USA%20TikTok%20New%20Account%20ki%20details%20chahiye." target="_blank">WhatsApp to Buy →</a>
+</article>
+
+<article class="account" data-tags="youtube uk new">
+<div class="account-top"><span class="tag">YouTube</span><span class="country">🇬🇧 UK</span></div>
+<h3>UK YouTube — New</h3><p>Fresh channel • Details on request</p>
+<div class="account-meta"><span>🆕 New</span><strong>Price: Contact</strong></div>
+<a class="buy" href="https://wa.me/923287210144?text=Assalamualaikum%20Bukhari%20Lab%2C%20mujhe%20UK%20YouTube%20New%20Account%20ki%20details%20chahiye." target="_blank">WhatsApp to Buy →</a>
+</article>
+
+<article class="account" data-tags="tiktok usa monetized">
+<div class="account-top"><span class="tag">TikTok</span><span class="country">🇺🇸 USA</span></div>
+<h3>USA TikTok — Monetized</h3><p>Monetization status subject to verification</p>
+<div class="account-meta"><span>💰 Monetized</span><strong>Price: Contact</strong></div>
+<a class="buy" href="https://wa.me/923287210144?text=Assalamualaikum%20Bukhari%20Lab%2C%20mujhe%20USA%20TikTok%20Monetized%20Account%20ki%20details%20chahiye." target="_blank">WhatsApp to Buy →</a>
+</article>
+
+<article class="account" data-tags="youtube usa monetized">
+<div class="account-top"><span class="tag">YouTube</span><span class="country">🇺🇸 USA</span></div>
+<h3>USA YouTube — Monetized</h3><p>Monetization status subject to verification</p>
+<div class="account-meta"><span>💰 Monetized</span><strong>Price: Contact</strong></div>
+<a class="buy" href="https://wa.me/923287210144?text=Assalamualaikum%20Bukhari%20Lab%2C%20mujhe%20USA%20YouTube%20Monetized%20Account%20ki%20details%20chahiye." target="_blank">WhatsApp to Buy →</a>
+</article>
+</div>
+
+<div style="margin-top:25px;padding:18px;border:1px solid var(--line);border-radius:16px;background:#0d1014;color:var(--muted);font-size:13px">
+<strong style="color:#fff">Buyer note:</strong> Listings are examples until you add your actual inventory. Verify ownership, account history, monetization status and current platform rules before any transaction.
+</div>
+</section>
+<section id="about" class="about section">
+<div><span class="eyebrow">ABOUT BUKHARI LAB</span><h2>Where creativity meets technology.</h2></div>
+<p>Bukhari Lab is a digital marketplace and creative brand focused on TikTok and YouTube account options, social media growth and AI content. We aim to provide clear account information and practical support for creators.</p>
+</section>
+
+<section class="cta"><div><span>READY TO BUILD?</span><h2>Let's turn your next idea into content.</h2></div><a class="btn primary" href="#contact">Contact Bukhari Lab →</a></section>
+
+<section id="contact" class="section contact">
+<div class="section-head"><span>CONTACT</span><h2>Let's work together.</h2></div>
+<div class="contact-box"><div><h3>Bukhari Lab</h3><p>For services, collaborations or digital content projects, send a message through your preferred channel.</p></div>
+<div class="contact-links"><a href="mailto:hello@bukharilab.com">✉ hello@bukharilab.com</a><a href="tel:+923287210144">☎ 03287210144</a><a href="https://wa.me/923287210144" target="_blank">◉ WhatsApp</a></div></div>
+</section>
+</main>
+
+<footer><div><strong>Bukhari Lab</strong><span>Digital Growth • AI Content • Creativity</span></div><p>© <span id="year"></span> Bukhari Lab. All rights reserved.</p></footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const menu=document.querySelector(".menu"),nav=document.querySelector(".navbar nav");
+menu.addEventListener("click",()=>{const open=nav.style.display==="flex";nav.style.display=open?"":"flex";if(!open){nav.style.position="absolute";nav.style.top="78px";nav.style.left="0";nav.style.right="0";nav.style.padding="20px 7%";nav.style.background="#0b0d11";nav.style.flexDirection="column"}});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{if(innerWidth<=850)nav.style.display=""}));
+
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+ btn.classList.add("active");
+ const f=btn.dataset.filter;
+ document.querySelectorAll(".account").forEach(card=>{
+   card.style.display=(f==="all"||card.dataset.tags.split(" ").includes(f))?"block":"none";
+ });
+}));
+</script>
+</body>
+</html>
